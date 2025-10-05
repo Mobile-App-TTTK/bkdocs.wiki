@@ -134,7 +134,7 @@ Mô tả chi tiết theo bước:
 1. Start — điểm bắt đầu của luồng.
 2. Truy cập trang tìm kiếm — người dùng vào giao diện tìm kiếm.
 3. Nhánh thao tác tìm kiếm:
-+ Nhập từ khóa — người dùng gõ từ khóa và gửi truy vấn.
+   - **Nhập từ khóa**: người dùng gõ từ khóa và gửi truy vấn.
 + Dùng bộ lọc — người dùng áp dụng bộ lọc (lọc theo khoa, môn, v.v) để thu hẹp kết quả.
 4. Quyết định: “Có kết quả?”:
 + Yes — nếu hệ thống trả về ít nhất một kết quả thì tiếp tục sang Hiển thị danh sách kết quả.
