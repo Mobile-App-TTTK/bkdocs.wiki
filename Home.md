@@ -20,15 +20,6 @@ Trang này lưu trữ toàn bộ tài liệu của dự án, bao gồm thông ti
 
 ---
 
-## Mục lục
-* [Tổng quan dự án](#tổng-quan-dự-án)
-* [Nghiên cứu thị trường](#nghiên-cứu-thị-trường)
-* [Mô hình kinh doanh (Business Canvas)](#mô-hình-kinh-doanh-business-canvas)
-* [Tính năng MVP](#tính-năng-mvp)
-* [Luồng người dùng (User Flows)](#luồng-người-dùng-user-flows)
-
----
-
 ## 1. Tổng quan dự án
 
 ## 2. Nghiên cứu thị trường
