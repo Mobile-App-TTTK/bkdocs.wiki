@@ -124,8 +124,11 @@ Dựa trên ma trận, MVP sẽ tập trung vào quadrant "Do it now" và một 
 Các tính năng khác (như đánh giá hoặc thông báo) sẽ được thêm ở phiên bản sau dựa trên feedback.
 
 ## 5. Luồng người dùng (User Flows)
+### 5.1. User Flow cho tính năng tìm kiếm tài liệu
+
 <img width="1667" height="630" alt="User Flow search" src="https://github.com/user-attachments/assets/66e08a6b-ed12-421b-a5b5-d6ae9bb85c85" />
-Biểu đồ minh họa luồng tìm kiếm tài liệu. Người dùng bắt đầu tại trang tìm kiếm, có thể nhập từ khóa hoặc sử dụng bộ lọc để truy vấn hệ thống. Nếu có kết quả, giao diện hiển thị danh sách kết quả; người dùng đánh giá tính phù hợp của các mục và chọn tài liệu để xem chi tiết. Nếu không có kết quả hoặc các kết quả không phù hợp, hệ thống hiển thị thông báo hoặc người dùng quay lại trang tìm kiếm để điều chỉnh truy vấn.
+
+Biểu đồ mô tả quy trình tìm kiếm tài liệu: người dùng bắt đầu tại trang tìm kiếm, có thể nhập từ khóa hoặc dùng bộ lọc, hệ thống kiểm tra và hiển thị kết quả; người dùng xem danh sách, đánh giá tính phù hợp, chọn tài liệu để xem chi tiết hoặc quay lại tìm kiếm nếu chưa tìm thấy tài liệu phù hợp.
 
 Mô tả chi tiết theo bước:
 1. Start — điểm bắt đầu của luồng.
@@ -136,8 +139,28 @@ Mô tả chi tiết theo bước:
 4. Quyết định: “Có kết quả?”:
 + Yes — nếu hệ thống trả về ít nhất một kết quả thì tiếp tục sang Hiển thị danh sách kết quả.
 + No — nếu không có kết quả nào khớp, hệ thống Hiển thị thông báo (thông báo không tìm thấy).
-5. Hiển thị danh sách kết quả — trình bày các mục tìm được cho người dùng (ví dụ: tiêu đề, mô tả ngắn, metadata).
+5. Hiển thị danh sách kết quả — hiển thị các kết quả khớp với tìm kiếm của người dùng.
 6. Quyết định: “Kết quả có phù hợp?”:
-+ Yes — người dùng chọn một mục trong danh sách (Chọn tài liệu), sau đó xem Chi tiết tài liệu và luồng kết thúc (End).
-+ No — nếu không có mục phù hợp, luồng quay lại Truy cập trang tìm kiếm (người dùng có thể sửa từ khóa, thay đổi bộ lọc hoặc thay đổi chiến lược tìm kiếm).
-7. End — kết thúc luồng sau khi người dùng xem chi tiết tài liệu.
++ Yes — người dùng chọn một tài liệu trong danh sách, sau đó xem chi tiết.
++ No — nếu không có tài liệu phù hợp, luồng quay lại Truy cập trang tìm kiếm (người dùng có thể sửa từ khóa hoặc thay đổi bộ lọc).
+7. End — kết thúc luồng.
+
+### 5.1. User Flow cho tính năng tải tài liệu
+
+<img width="1407" height="390" alt="User Flow download" src="https://github.com/user-attachments/assets/d942a236-09c2-4250-9128-43fe3b12d815" />
+
+Biểu đồ mô tả quy trình tải tài liệu từ khi người dùng bắt đầu cho đến khi kết thúc. Quy trình cho phép xem trước tài liệu để quyết định có tải tài liệu hay không. Nếu muốn tải tài liệu, thực hiện thao tác “Tải xuống”, ứng dụng sẽ kiểm tra kết quả tải và thông báo thành công hoặc thất bại (với khả năng thử lại).
+
+Mô tả theo từng bước:
+1. Start (bắt đầu) — Điểm khởi hành của luồng.
+2. Hiển thị chi tiết tài liệu: cho phép người dùng xem trước tài liệu
+3. Quyết định: “Có tài không?”:
++ Yes (có) — tiếp tục sang bước 4.
++ No (không) — quay lại Tìm kiếm tài liệu
+4. Nhấn nút “Tải xuống”: hệ thống thực hiện hành động tải tài liệu.
+5. Quyết định: “Tải thành công?”:
++ Yes (có) — dẫn đến Thông báo thành công.
++ No (không) — dẫn đến Thông báo thất bại.
+6. Thông báo thành công — hiển thị thông báo thành công cho người dùng, sau đó luồng kết thúc.
+7. Thông báo thất bại — hiển thị lỗi thất bại; luồng có khả năng quay lại bước 4 để người dùng thử lại.
+8. End — Kết thúc luồng.
