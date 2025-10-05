@@ -124,3 +124,20 @@ Dựa trên ma trận, MVP sẽ tập trung vào quadrant "Do it now" và một 
 Các tính năng khác (như đánh giá hoặc thông báo) sẽ được thêm ở phiên bản sau dựa trên feedback.
 
 ## 5. Luồng người dùng (User Flows)
+<img width="1667" height="630" alt="User Flow search" src="https://github.com/user-attachments/assets/66e08a6b-ed12-421b-a5b5-d6ae9bb85c85" />
+Biểu đồ minh họa luồng tìm kiếm tài liệu. Người dùng bắt đầu tại trang tìm kiếm, có thể nhập từ khóa hoặc sử dụng bộ lọc để truy vấn hệ thống. Nếu có kết quả, giao diện hiển thị danh sách kết quả; người dùng đánh giá tính phù hợp của các mục và chọn tài liệu để xem chi tiết. Nếu không có kết quả hoặc các kết quả không phù hợp, hệ thống hiển thị thông báo hoặc người dùng quay lại trang tìm kiếm để điều chỉnh truy vấn.
+
+Mô tả chi tiết theo bước:
+1. Start — điểm bắt đầu của luồng.
+2. Truy cập trang tìm kiếm — người dùng vào giao diện tìm kiếm (search page).
+3. Nhánh thao tác tìm kiếm:
++ Nhập từ khóa — người dùng gõ từ khóa và gửi truy vấn.
++ Dùng bộ lọc — người dùng áp dụng bộ lọc (lọc theo khoa, môn, v.v) để thu hẹp kết quả.
+4. Quyết định: “Có kết quả?”:
++ Yes — nếu hệ thống trả về ít nhất một kết quả thì tiếp tục sang Hiển thị danh sách kết quả.
++ No — nếu không có kết quả nào khớp, hệ thống Hiển thị thông báo (thông báo không tìm thấy).
+5. Hiển thị danh sách kết quả — trình bày các mục tìm được cho người dùng (ví dụ: tiêu đề, mô tả ngắn, metadata).
+6. Quyết định: “Kết quả có phù hợp?”:
++ Yes — người dùng chọn một mục trong danh sách (Chọn tài liệu), sau đó xem Chi tiết tài liệu và luồng kết thúc (End).
++ No — nếu không có mục phù hợp, luồng quay lại Truy cập trang tìm kiếm (người dùng có thể sửa từ khóa, thay đổi bộ lọc hoặc thay đổi chiến lược tìm kiếm).
+7. End — kết thúc luồng sau khi người dùng xem chi tiết tài liệu.
