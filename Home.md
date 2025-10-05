@@ -24,6 +24,30 @@ Trang này lưu trữ toàn bộ tài liệu của dự án, bao gồm thông ti
 
 ## 2. Nghiên cứu thị trường
 
+### 2.1. Các Sản Phẩm Tương Tự Trên Thị Trường
+Dựa trên nghiên cứu thị trường qua các nguồn trực tuyến, nhóm đã xác định một số sản phẩm tương tự tập trung vào việc quản lý và chia sẻ tài liệu học tập cho sinh viên đại học. Các sản phẩm này giải quyết vấn đề phân tán tài liệu bằng cách cung cấp kho lưu trữ tập trung, upload/download, và các tính năng hỗ trợ học tập.
+
+1. **Studocu**  
+   Studocu là nền tảng toàn cầu dành cho sinh viên đại học, cho phép upload và chia sẻ tài liệu như notes, slides, đề thi cũ. Tính năng chính: AI tự động tổ chức tài liệu thành Smart Notes, Quizzes và Flashcards; tìm kiếm theo khóa học/trường đại học; hỗ trợ đa ngôn ngữ. Với 50 triệu tài liệu và 60 triệu người dùng hàng tháng, nó giúp giảm trùng lặp bằng cách khuyến khích chia sẻ từ cộng đồng. Tuy nhiên, chất lượng tài liệu phụ thuộc vào người dùng, có thể thiếu kiểm duyệt chính thức.
+
+2. **Course Hero**  
+   Course Hero tập trung vào sinh viên đại học Mỹ và quốc tế, cho phép upload tài liệu cá nhân để mở khóa nội dung khác. Tính năng chính: AI cung cấp giải thích, câu trả lời từng bước; tìm kiếm tài liệu theo trường/khóa học; hỗ trợ tutor trực tuyến. Nền tảng có hàng triệu tài liệu như notes, slides, exams, giúp chia sẻ và quản lý dễ dàng, nhưng yêu cầu đăng ký hoặc upload để truy cập đầy đủ, có thể dẫn đến vấn đề bản quyền.
+
+3. **Google Classroom**  
+   Google Classroom là công cụ miễn phí từ Google, chủ yếu dành cho giáo viên và học sinh/sinh viên (có thể dùng ở đại học). Tính năng chính: Tạo lớp học ảo để chia sẻ assignments, slides, notes; tích hợp Google Drive cho lưu trữ; feedback thời gian thực và analytics. Nó giúp quản lý tài liệu tập trung trong nhóm lớp, nhưng phụ thuộc vào giáo viên khởi tạo, ít hỗ trợ chia sẻ tự do giữa sinh viên và thiếu gợi ý AI nâng cao.
+
+4. **Quizlet**  
+   Quizlet là ứng dụng học tập dựa trên flashcards dành cho sinh viên và học sinh, cho phép tạo và chia sẻ study sets, flashcards, quizzes từ tài liệu học tập. Tính năng chính: Tạo flashcards miễn phí, chia sẻ với cộng đồng, tích hợp study modes như Learn, Test, Match; hỗ trợ upload materials để generate study guides tự động. Với hàng triệu người dùng, nó giúp chia sẻ tài liệu học tập nhanh chóng, nhưng tập trung chủ yếu vào flashcards và quizzes hơn là tài liệu đầy đủ như slides hoặc đề thi, và một số tính năng nâng cao yêu cầu membership.
+
+5. **Evernote**  
+   Evernote là ứng dụng ghi chép đa nền tảng, phù hợp cho sinh viên quản lý và chia sẻ notes, documents. Tính năng chính: Tạo notebooks cho từng lớp học, upload/scan notes và tài liệu, chia sẻ qua URL hoặc invite; đồng bộ cross-device, tổ chức bằng tags và search. Nó hỗ trợ sinh viên lưu trữ tài liệu tập trung và chia sẻ với nhóm, nhưng không chuyên biệt cho học tập đại học (ít tích hợp quizzes hay gợi ý AI), và có thể phức tạp cho người dùng mới.
+
+### 2.2. Tóm Tắt Và Nhận Định
+
+Các sản phẩm tương tự như Studocu, Course Hero, Google Classroom, Quizlet và Evernote đều cung cấp nền tảng tập trung để chia sẻ tài liệu học tập, giảm vấn đề phân tán và trùng lặp qua upload/download, tìm kiếm theo khóa học, và một số tính năng AI (như tóm tắt hoặc gợi ý). Tuy nhiên, chúng chủ yếu hướng đến thị trường toàn cầu hoặc giáo dục K-12, thiếu sự tùy chỉnh cho môi trường địa phương như Việt Nam (ví dụ: không tích hợp với chương trình học cụ thể của Đại học Bách Khoa, ngôn ngữ tiếng Việt hạn chế, và kiểm duyệt chất lượng chưa chặt chẽ từ giảng viên).
+
+**Nhận định về cơ hội và khác biệt cho ứng dụng nhóm**: Ứng dụng có thể khai thác khoảng trống bằng cách tập trung vào cộng đồng sinh viên Bách Khoa (Việt Nam), với phân quyền admin cho giảng viên/khoa để kiểm duyệt tài liệu chính thức, giảm rủi ro chất lượng kém – điều mà các app toàn cầu như Studocu thiếu. Khác biệt nổi bật: Tích hợp gợi ý tài liệu dựa trên chương trình học địa phương (theo môn/khoa), hỗ trợ tiếng Việt đầy đủ, và khuyến khích chia sẻ nội bộ mà không yêu cầu upload để mở khóa (như Course Hero). Điều này tạo lợi thế cạnh tranh ở thị trường là sinh viên đại học Bách Khoa, giúp xây dựng kho tài liệu cập nhật, đáng tin cậy, và giảm phụ thuộc vào group Zalo/Drive phân tán. Trong giai đoạn đầu, ứng dụng dự kiến thu hút từ 1.000–5.000 sinh viên Bách Khoa, thông qua kênh truyền thông nội bộ sinh viên và triển khai thử nghiệm tại một số khoa có nhu cầu cao như CNTT, Điện – Điện tử, và Cơ khí.
+
 ## 3. Mô hình kinh doanh (Business Canvas)
 
 ## 4. Tính năng MVP
