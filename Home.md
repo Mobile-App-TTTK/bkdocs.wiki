@@ -135,14 +135,14 @@ Mô tả chi tiết theo bước:
 2. Truy cập trang tìm kiếm — người dùng vào giao diện tìm kiếm.
 3. Nhánh thao tác tìm kiếm:
    - **Nhập từ khóa**: người dùng gõ từ khóa và gửi truy vấn.
-+ Dùng bộ lọc — người dùng áp dụng bộ lọc (lọc theo khoa, môn, v.v) để thu hẹp kết quả.
+   - **Dùng bộ lọc**: người dùng áp dụng bộ lọc (lọc theo khoa, môn, v.v) để thu hẹp kết quả.
 4. Quyết định: “Có kết quả?”:
-+ Yes — nếu hệ thống trả về ít nhất một kết quả thì tiếp tục sang Hiển thị danh sách kết quả.
-+ No — nếu không có kết quả nào khớp, hệ thống Hiển thị thông báo (thông báo không tìm thấy).
+   - **Yes**: nếu hệ thống trả về ít nhất một kết quả thì tiếp tục sang Hiển thị danh sách kết quả.
+   - **No**: nếu không có kết quả nào khớp, hệ thống Hiển thị thông báo (thông báo không tìm thấy).
 5. Hiển thị danh sách kết quả — hiển thị các kết quả khớp với tìm kiếm của người dùng.
 6. Quyết định: “Kết quả có phù hợp?”:
-+ Yes — người dùng chọn một tài liệu trong danh sách, sau đó xem chi tiết.
-+ No — nếu không có tài liệu phù hợp, luồng quay lại Truy cập trang tìm kiếm (người dùng có thể sửa từ khóa hoặc thay đổi bộ lọc).
+   - **Yes**: người dùng chọn một tài liệu trong danh sách, sau đó xem chi tiết.
+   - **No**: nếu không có tài liệu phù hợp, luồng quay lại Truy cập trang tìm kiếm (người dùng có thể sửa từ khóa hoặc thay đổi bộ lọc).
 7. End — kết thúc luồng.
 
 ### 5.1. User Flow cho tính năng tải tài liệu
@@ -155,12 +155,12 @@ Mô tả theo từng bước:
 1. Start (bắt đầu) — Điểm khởi hành của luồng.
 2. Hiển thị chi tiết tài liệu: cho phép người dùng xem trước tài liệu
 3. Quyết định: “Có tài không?”:
-+ Yes (có) — tiếp tục sang bước 4.
-+ No (không) — quay lại Tìm kiếm tài liệu
+   - **Yes**: tiếp tục sang bước 4.
+   - **No**: quay lại Tìm kiếm tài liệu
 4. Nhấn nút “Tải xuống”: hệ thống thực hiện hành động tải tài liệu.
 5. Quyết định: “Tải thành công?”:
-+ Yes (có) — dẫn đến Thông báo thành công.
-+ No (không) — dẫn đến Thông báo thất bại.
+   - **Yes**: dẫn đến Thông báo thành công.
+   - **No**: dẫn đến Thông báo thất bại.
 6. Thông báo thành công — hiển thị thông báo thành công cho người dùng, sau đó luồng kết thúc.
 7. Thông báo thất bại — hiển thị lỗi thất bại; luồng có khả năng quay lại bước 4 để người dùng thử lại.
 8. End — Kết thúc luồng.
