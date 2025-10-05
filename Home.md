@@ -132,7 +132,7 @@ Biểu đồ mô tả quy trình tìm kiếm tài liệu: người dùng bắt �
 
 Mô tả chi tiết theo bước:
 1. Start — điểm bắt đầu của luồng.
-2. Truy cập trang tìm kiếm — người dùng vào giao diện tìm kiếm (search page).
+2. Truy cập trang tìm kiếm — người dùng vào giao diện tìm kiếm.
 3. Nhánh thao tác tìm kiếm:
 + Nhập từ khóa — người dùng gõ từ khóa và gửi truy vấn.
 + Dùng bộ lọc — người dùng áp dụng bộ lọc (lọc theo khoa, môn, v.v) để thu hẹp kết quả.
