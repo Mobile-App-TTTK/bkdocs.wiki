@@ -22,6 +22,10 @@ Trang này lưu trữ toàn bộ tài liệu của dự án, bao gồm thông ti
 
 ## 1. Tổng quan dự án
 
+Tên dự án: BKDocs
+Slogan: "Made for BK, by BK"
+Mô tả ngắn: BKDocs là ứng dụng di động được xây dựng bởi sinh viên Bách khoa và dành cho sinh viên Bách khoa. Ứng dụng hướng đến việc tập trung hóa tài nguyên học tập, giúp sinh viên lưu trữ, tìm kiếm và chia sẻ tài liệu một cách dễ dàng. Bằng cách giải quyết tình trạng tài liệu phân tán và khó tra cứu, BKDocs giúp sinh viên tiết kiệm thời gian, học tập hiệu quả hơn, đồng thời tạo nên một cộng đồng chia sẻ tài liệu phù hợp với đặc thù từng môn học tại Bách khoa.
+
 ## 2. Nghiên cứu thị trường
 
 ### 2.1. Các Sản Phẩm Tương Tự Trên Thị Trường
@@ -51,6 +55,8 @@ Các sản phẩm tương tự như Studocu, Course Hero, Google Classroom, Quiz
 ## 3. Mô hình kinh doanh (Business Canvas)
 
 <img width="772" height="540" alt="bkdocs-business canvasArtboard 1" src="https://github.com/user-attachments/assets/5aaa92df-548c-4471-98ed-e869b104ffc4" />
+
+Unique Value Proposition: Hệ thống gợi ý và phân loại tài liệu theo môn học cụ thể tại Bách Khoa, giúp sinh viên dễ tìm đúng cái mình cần. Sử dụng gợi ý dựa trên dữ liệu (recommendation) để đề xuất tài liệu phù hợp với từng sinh viên. Hơn nữa, vì chính sinh viên Bách Khoa phát triển ứng dụng, nên nắm rõ khó khăn, nhu cầu thực tế, và thói quen học tập của người dùng.
 
 ## 4. Tính năng MVP
 
