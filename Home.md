@@ -22,9 +22,9 @@ Trang này lưu trữ toàn bộ tài liệu của dự án, bao gồm thông ti
 
 ## 1. Tổng quan dự án
 
-Tên dự án: BKDocs
-Slogan: "Made for BK, by BK"
-Mô tả ngắn: BKDocs là ứng dụng di động được xây dựng bởi sinh viên Bách khoa và dành cho sinh viên Bách khoa. Ứng dụng hướng đến việc tập trung hóa tài nguyên học tập, giúp sinh viên lưu trữ, tìm kiếm và chia sẻ tài liệu một cách dễ dàng. Bằng cách giải quyết tình trạng tài liệu phân tán và khó tra cứu, BKDocs giúp sinh viên tiết kiệm thời gian, học tập hiệu quả hơn, đồng thời tạo nên một cộng đồng chia sẻ tài liệu phù hợp với đặc thù từng môn học tại Bách khoa.
+* Tên dự án: BKDocs
+* Slogan: "Made for BK, by BK"
+* Mô tả ngắn: BKDocs là ứng dụng di động được xây dựng bởi sinh viên Bách khoa và dành cho sinh viên Bách khoa. Ứng dụng hướng đến việc tập trung hóa tài nguyên học tập, giúp sinh viên lưu trữ, tìm kiếm và chia sẻ tài liệu một cách dễ dàng. Bằng cách giải quyết tình trạng tài liệu phân tán và khó tra cứu, BKDocs giúp sinh viên tiết kiệm thời gian, học tập hiệu quả hơn, đồng thời tạo nên một cộng đồng chia sẻ tài liệu phù hợp với đặc thù từng môn học tại Bách khoa.
 
 ## 2. Nghiên cứu thị trường
 
