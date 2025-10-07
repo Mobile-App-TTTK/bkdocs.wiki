@@ -49,7 +49,8 @@ Các sản phẩm tương tự như Studocu, Course Hero, Google Classroom, Quiz
 **Nhận định về cơ hội và khác biệt cho ứng dụng nhóm**: Ứng dụng có thể khai thác khoảng trống bằng cách tập trung vào cộng đồng sinh viên Bách Khoa (Việt Nam), với phân quyền admin cho giảng viên/khoa để kiểm duyệt tài liệu chính thức, giảm rủi ro chất lượng kém – điều mà các app toàn cầu như Studocu thiếu. Khác biệt nổi bật: Tích hợp gợi ý tài liệu dựa trên chương trình học địa phương (theo môn/khoa), hỗ trợ tiếng Việt đầy đủ, và khuyến khích chia sẻ nội bộ mà không yêu cầu upload để mở khóa (như Course Hero). Điều này tạo lợi thế cạnh tranh ở thị trường là sinh viên đại học Bách Khoa, giúp xây dựng kho tài liệu cập nhật, đáng tin cậy, và giảm phụ thuộc vào group Zalo/Drive phân tán. Trong giai đoạn đầu, ứng dụng dự kiến thu hút từ 1.000–5.000 sinh viên Bách Khoa, thông qua kênh truyền thông nội bộ sinh viên và triển khai thử nghiệm tại một số khoa có nhu cầu cao như CNTT, Điện – Điện tử, và Cơ khí.
 
 ## 3. Mô hình kinh doanh (Business Canvas)
-![alt](url)
+
+<img width="1544" height="1080" alt="bkdocs-business canvasArtboard 1" src="https://github.com/user-attachments/assets/5aaa92df-548c-4471-98ed-e869b104ffc4" />
 
 ## 4. Tính năng MVP
 
