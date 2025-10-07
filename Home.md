@@ -50,7 +50,7 @@ Các sản phẩm tương tự như Studocu, Course Hero, Google Classroom, Quiz
 
 ## 3. Mô hình kinh doanh (Business Canvas)
 
-<img width="1544" height="1080" alt="bkdocs-business canvasArtboard 1" src="https://github.com/user-attachments/assets/5aaa92df-548c-4471-98ed-e869b104ffc4" />
+<img width="772" height="540" alt="bkdocs-business canvasArtboard 1" src="https://github.com/user-attachments/assets/5aaa92df-548c-4471-98ed-e869b104ffc4" />
 
 ## 4. Tính năng MVP
 
