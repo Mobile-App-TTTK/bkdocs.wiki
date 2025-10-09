@@ -14,9 +14,9 @@ Trang này lưu trữ toàn bộ tài liệu của dự án, bao gồm thông ti
 | Họ và tên              | MSSV     | Vai trò                  |
 |------------------------|----------|--------------------------|
 | Trần Thành Tài         | 2213001  | Trưởng nhóm / Frontend   |
-| Nguyễn Trường Thịnh    |          | Backend                  |
-| Nguyễn Minh Khánh      |          | Backend                  |
-| Dương Minh Thuận       |          | Frontend                 |
+| Nguyễn Trường Thịnh    | 2213298  | Backend                  |
+| Nguyễn Minh Khánh      | 2211523  | Backend                  |
+| Dương Minh Thuận       | 2114930  | Frontend                 |
 
 ---
 
@@ -28,29 +28,121 @@ Trang này lưu trữ toàn bộ tài liệu của dự án, bao gồm thông ti
 
 ## 2. Nghiên cứu thị trường
 
-### 2.1. Các Sản Phẩm Tương Tự Trên Thị Trường
-Dựa trên nghiên cứu thị trường qua các nguồn trực tuyến, nhóm đã xác định một số sản phẩm tương tự tập trung vào việc quản lý và chia sẻ tài liệu học tập cho sinh viên đại học. Các sản phẩm này giải quyết vấn đề phân tán tài liệu bằng cách cung cấp kho lưu trữ tập trung, upload/download, và các tính năng hỗ trợ học tập.
+### 2.1. Các Sản phẩm Tương tự trên Thị trường
 
-1. **Studocu**  
-   Studocu là nền tảng toàn cầu dành cho sinh viên đại học, cho phép upload và chia sẻ tài liệu như notes, slides, đề thi cũ. Tính năng chính: AI tự động tổ chức tài liệu thành Smart Notes, Quizzes và Flashcards; tìm kiếm theo khóa học/trường đại học; hỗ trợ đa ngôn ngữ. Với 50 triệu tài liệu và 60 triệu người dùng hàng tháng, nó giúp giảm trùng lặp bằng cách khuyến khích chia sẻ từ cộng đồng. Tuy nhiên, chất lượng tài liệu phụ thuộc vào người dùng, có thể thiếu kiểm duyệt chính thức.
+Dựa trên khảo sát từ nhiều nguồn trực tuyến, nhóm đã xác định một số nền tảng phổ biến trong việc **quản lý và chia sẻ tài liệu học tập** cho sinh viên đại học. Các nền tảng này tập trung vào giải quyết vấn đề **phân tán tài liệu**, giúp người học dễ dàng **tìm kiếm, lưu trữ**.
 
-2. **Course Hero**  
-   Course Hero tập trung vào sinh viên đại học Mỹ và quốc tế, cho phép upload tài liệu cá nhân để mở khóa nội dung khác. Tính năng chính: AI cung cấp giải thích, câu trả lời từng bước; tìm kiếm tài liệu theo trường/khóa học; hỗ trợ tutor trực tuyến. Nền tảng có hàng triệu tài liệu như notes, slides, exams, giúp chia sẻ và quản lý dễ dàng, nhưng yêu cầu đăng ký hoặc upload để truy cập đầy đủ, có thể dẫn đến vấn đề bản quyền.
+#### **Studocu**
 
-3. **Google Classroom**  
-   Google Classroom là công cụ miễn phí từ Google, chủ yếu dành cho giáo viên và học sinh/sinh viên (có thể dùng ở đại học). Tính năng chính: Tạo lớp học ảo để chia sẻ assignments, slides, notes; tích hợp Google Drive cho lưu trữ; feedback thời gian thực và analytics. Nó giúp quản lý tài liệu tập trung trong nhóm lớp, nhưng phụ thuộc vào giáo viên khởi tạo, ít hỗ trợ chia sẻ tự do giữa sinh viên và thiếu gợi ý AI nâng cao.
+Studocu là nền tảng toàn cầu cho sinh viên đại học, cho phép tải lên và chia sẻ các loại tài liệu như ghi chú, slide, đề thi cũ.
+**Tính năng chính:**
 
-4. **Quizlet**  
-   Quizlet là ứng dụng học tập dựa trên flashcards dành cho sinh viên và học sinh, cho phép tạo và chia sẻ study sets, flashcards, quizzes từ tài liệu học tập. Tính năng chính: Tạo flashcards miễn phí, chia sẻ với cộng đồng, tích hợp study modes như Learn, Test, Match; hỗ trợ upload materials để generate study guides tự động. Với hàng triệu người dùng, nó giúp chia sẻ tài liệu học tập nhanh chóng, nhưng tập trung chủ yếu vào flashcards và quizzes hơn là tài liệu đầy đủ như slides hoặc đề thi, và một số tính năng nâng cao yêu cầu membership.
+* AI tự động tổ chức tài liệu thành *Smart Notes*, *Quizzes*, và *Flashcards*
+* Tìm kiếm theo khóa học/trường đại học, hỗ trợ đa ngôn ngữ
+* Kho dữ liệu hơn **50 triệu tài liệu** và **60 triệu người dùng hàng tháng**
 
-5. **Evernote**  
-   Evernote là ứng dụng ghi chép đa nền tảng, phù hợp cho sinh viên quản lý và chia sẻ notes, documents. Tính năng chính: Tạo notebooks cho từng lớp học, upload/scan notes và tài liệu, chia sẻ qua URL hoặc invite; đồng bộ cross-device, tổ chức bằng tags và search. Nó hỗ trợ sinh viên lưu trữ tài liệu tập trung và chia sẻ với nhóm, nhưng không chuyên biệt cho học tập đại học (ít tích hợp quizzes hay gợi ý AI), và có thể phức tạp cho người dùng mới.
+**Hạn chế:**
 
-### 2.2. Tóm Tắt Và Nhận Định
+* Chất lượng tài liệu phụ thuộc vào người dùng (thiếu kiểm duyệt chính thức).
+* Không có cơ chế xác thực tài liệu học thuật hoặc giảng viên.
 
-Các sản phẩm tương tự như Studocu, Course Hero, Google Classroom, Quizlet và Evernote đều cung cấp nền tảng tập trung để chia sẻ tài liệu học tập, giảm vấn đề phân tán và trùng lặp qua upload/download, tìm kiếm theo khóa học, và một số tính năng AI (như tóm tắt hoặc gợi ý). Tuy nhiên, chúng chủ yếu hướng đến thị trường toàn cầu hoặc giáo dục K-12, thiếu sự tùy chỉnh cho môi trường địa phương như Việt Nam (ví dụ: không tích hợp với chương trình học cụ thể của Đại học Bách Khoa, ngôn ngữ tiếng Việt hạn chế, và kiểm duyệt chất lượng chưa chặt chẽ từ giảng viên).
+#### **Course Hero**
 
-**Nhận định về cơ hội và khác biệt cho ứng dụng nhóm**: Ứng dụng có thể khai thác khoảng trống bằng cách tập trung vào cộng đồng sinh viên Bách Khoa (Việt Nam), với phân quyền admin cho giảng viên/khoa để kiểm duyệt tài liệu chính thức, giảm rủi ro chất lượng kém – điều mà các app toàn cầu như Studocu thiếu. Khác biệt nổi bật: Tích hợp gợi ý tài liệu dựa trên chương trình học địa phương (theo môn/khoa), hỗ trợ tiếng Việt đầy đủ, và khuyến khích chia sẻ nội bộ mà không yêu cầu upload để mở khóa (như Course Hero). Điều này tạo lợi thế cạnh tranh ở thị trường là sinh viên đại học Bách Khoa, giúp xây dựng kho tài liệu cập nhật, đáng tin cậy, và giảm phụ thuộc vào group Zalo/Drive phân tán. Trong giai đoạn đầu, ứng dụng dự kiến thu hút từ 1.000–5.000 sinh viên Bách Khoa, thông qua kênh truyền thông nội bộ sinh viên và triển khai thử nghiệm tại một số khoa có nhu cầu cao như CNTT, Điện – Điện tử, và Cơ khí.
+Course Hero tập trung vào sinh viên quốc tế, đặc biệt là Mỹ. Người dùng có thể tải tài liệu để **có quyền truy cập** các nội dung khác.
+**Tính năng chính:**
+
+* AI hỗ trợ giải thích từng bước, cung cấp *tutor trực tuyến*
+* Tìm kiếm theo trường học và khóa học
+* Hàng triệu tài liệu gồm notes, slides, exams
+
+**Hạn chế:**
+
+* Bắt buộc đăng ký hoặc upload để mở khóa nội dung
+* Có rủi ro bản quyền khi chia sẻ tài liệu học thuật.
+
+#### **Google Classroom**
+
+Google Classroom là công cụ **miễn phí từ Google**, chủ yếu phục vụ giáo viên và học sinh/sinh viên.
+**Tính năng chính:**
+
+* Tạo lớp học ảo để chia sẻ *assignments*, *slides*, *notes*
+* Tích hợp với Google Drive và Google Meet
+* Cung cấp feedback thời gian thực và analytics
+
+**Hạn chế:**
+
+* Phụ thuộc vào giảng viên khởi tạo lớp học
+* Không hỗ trợ chia sẻ tự do giữa sinh viên
+* Thiếu tính năng AI hoặc gợi ý nội dung học tập.
+
+#### **Quizlet**
+
+Quizlet là ứng dụng học tập dựa trên **flashcards**, giúp người học ôn luyện nhanh qua *study sets* và *quizzes*.
+**Tính năng chính:**
+
+* Tạo và chia sẻ flashcards miễn phí
+* Nhiều chế độ học tập như *Learn*, *Test*, *Match*
+* Tự động tạo study guide từ tài liệu upload
+
+**Hạn chế:**
+
+* Tập trung vào flashcards, không phù hợp cho tài liệu học đầy đủ như slides hay đề thi
+* Một số tính năng nâng cao yêu cầu gói membership.
+
+#### **Evernote**
+
+Evernote là ứng dụng ghi chép đa nền tảng, hỗ trợ lưu trữ và chia sẻ notes, tài liệu.
+**Tính năng chính:**
+
+* Tạo notebooks theo môn học, upload/scan notes
+* Tổ chức bằng *tags*, tìm kiếm nâng cao
+* Chia sẻ qua link hoặc lời mời, đồng bộ trên nhiều thiết bị
+
+**Hạn chế:**
+
+* Không chuyên biệt cho môi trường đại học
+* Thiếu tính năng cộng đồng, AI học tập, và hỗ trợ tiếng Việt.
+
+### 2.2. Bảng So Sánh Tổng Hợp
+
+| Tiêu chí                                           | **Studocu**                | **Course Hero**           | **Google Classroom**         | **Quizlet**          | **Evernote**                    |
+| -------------------------------------------------- | -------------------------- | ------------------------- | ---------------------------- | -------------------- | ------------------------------- |
+| **Đối tượng chính**                                | Sinh viên đại học toàn cầu | Sinh viên đại học quốc tế | Giáo viên & sinh viên        | Học sinh & sinh viên | Người học & nhân viên văn phòng |
+| **Chia sẻ tài liệu**                               | Upload & tải xuống       | Upload & mở khóa        | Qua lớp học               | Flashcards        | Notes & links                 |
+| **AI hỗ trợ học tập**                              | Smart Notes, Quizzes     | Giải thích, tutor AI    | Hạn chế                   | Flashcard AI       | Hạn chế                      |
+| **Phân quyền & kiểm duyệt**                        | Người dùng cộng đồng     | Người dùng cộng đồng    | Giáo viên quản lý          | Không có           | Giới hạn                     |
+| **Ngôn ngữ hỗ trợ**                                | Đa ngôn ngữ             | Tiếng Anh chủ yếu      | Đa ngôn ngữ               | Đa ngôn ngữ       | Đa ngôn ngữ                  |
+| **Tùy chỉnh theo chương trình học Việt Nam**       | Không có                         | Không có                        | Có thể nhưng không tối ưu | Không có                   | Không có                              |
+| **Hướng đến cộng đồng địa phương ** | Không có                       | Không có                        | Theo lớp học              | Không có                   | Không có                             |
+
+### 2.3. Nhận Định & Cơ Hội
+
+Các nền tảng trên đều **giải quyết bài toán chia sẻ và lưu trữ tài liệu học tập**, nhưng hướng đến **thị trường toàn cầu** và **mô hình người dùng mở**, dẫn đến một số hạn chế khi áp dụng trong môi trường đại học Việt Nam:
+
+**Khoảng trống thị trường (Market Gaps):**
+
+* **Thiếu nền tảng nội địa hóa:** Không nền tảng nào tích hợp chương trình học của các trường Việt Nam (như Đại học Bách Khoa).
+* **Thiếu kiểm duyệt chất lượng:** Tài liệu phụ thuộc vào người dùng, không có sự xác nhận từ giảng viên hoặc khoa.
+* **Chưa hỗ trợ tốt tiếng Việt và AI trong học thuật của Việt Nam:** Phần lớn công cụ AI chỉ dùng tiếng Anh, nên chưa phù hợp với cách dùng từ và thuật ngữ học thuật tiếng Việt.
+* **Rào cản truy cập:** Một số nền tảng yêu cầu *upload để unlock* hoặc trả phí mới xem đầy đủ tài liệu.
+
+**Cơ hội cho ứng dụng nhóm:**
+
+* Tập trung vào **cộng đồng sinh viên Bách Khoa**, nơi nhu cầu chia sẻ tài liệu nội bộ rất lớn nhưng phân tán (Drive, Zalo...).
+* Tích hợp **phân quyền kiểm duyệt**: giảng viên/khoa có thể duyệt tài liệu chính thức, tăng độ tin cậy.
+* Xây dựng **AI gợi ý tài liệu học tập** dựa trên **môn học, khoa, và chương trình đào tạo Việt Nam**.
+* Hỗ trợ **100% tiếng Việt**, phù hợp với thói quen sinh viên.
+* Không yêu cầu upload để unlock tài liệu, khuyến khích **chia sẻ tự nguyện** và **cộng đồng học tập chất lượng**.
+
+**Dự báo tiềm năng ban đầu:**
+Giai đoạn thử nghiệm dự kiến thu hút **1.000–5.000 sinh viên Đại học Bách Khoa**, triển khai qua các **kênh truyền thông nội bộ sinh viên** và **thử nghiệm tại các khoa có nhu cầu cao** như:
+
+* Công nghệ Thông tin,
+* Điện – Điện tử,
+* Cơ khí.
+
+### Tóm tắt ngắn
+Các nền tảng quốc tế như Studocu hay Course Hero có ưu thế về dữ liệu toàn cầu và AI, nhưng lại thiếu **tính phù hợp với người dùng Việt Nam**, như **ngôn ngữ, kiểm duyệt nội dung**, và **kết nối với cộng đồng học thuật trong nước**. Ứng dụng của nhóm hướng đến việc trở thành **nền tảng học tập dành riêng cho sinh viên Việt Nam – đặc biệt là sinh viên Đại học Bách Khoa**, tập trung vào **nội dung chất lượng, phù hợp với chương trình học trong nước**, và **AI hiểu tiếng Việt**, giúp tạo nên **sự khác biệt rõ ràng** so với các sản phẩm hiện có.
 
 ## 3. Mô hình kinh doanh (Business Canvas)
 
