@@ -137,7 +137,7 @@ Các nền tảng trên đều **giải quyết bài toán chia sẻ và lưu tr
 **Dự báo tiềm năng ban đầu:**
 Giai đoạn thử nghiệm dự kiến thu hút **1.000–5.000 sinh viên Đại học Bách Khoa**, triển khai qua các **kênh truyền thông nội bộ sinh viên** và **thử nghiệm tại các khoa có nhu cầu cao** như:
 
-* Công nghệ Thông tin,
+* Máy tính,
 * Điện – Điện tử,
 * Cơ khí.
 
